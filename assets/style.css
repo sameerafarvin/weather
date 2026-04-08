@@ -1,0 +1,32 @@
+body {
+	background-color: #110236;
+    
+    text-align: center;
+    color: aliceblue;
+}
+
+
+.headcard {
+    font-size: larger;
+    padding: 50px;
+    width:600px;
+    margin: 10px auto;
+}
+.weather-card {
+	background-color: blue !important;
+	border: 2px solid #adb1f0 !important;
+    padding: 50px;
+    width:600px;
+    margin: 10px auto;
+}
+.my-custom-btn {
+    background-color: #f4ebeb; /* custom color */
+    border: none;
+    border-radius: 10px;
+    padding: 10px 25px;
+    font-weight: bold;
+    transition: all 0.3s ease;
+    color: #5e5b5b;
+}
+
+
