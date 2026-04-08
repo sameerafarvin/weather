@@ -7,7 +7,7 @@ function getWeather() {
   // Fetch weather data for the city entered by the user.
   const city = document.getElementById('cityInput').value;
 
-  const apiKey = 'ce0ff163dd61f881eeea3b83d3491127'; // replace this
+  const apiKey = '765dc496741eed0c2e0adde10ce7e1e4'; // replace this
   const url = `https://api.openweathermap.org/data/2.5/weather?q=${city}&appid=${apiKey}&units=metric`;
 
   fetch(url)
