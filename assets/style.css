@@ -1,8 +1,8 @@
 body {
-	background-color: #110236;
+	background-color: #adb1f0;
     
     text-align: center;
-    color: aliceblue;
+    color: rgb(4, 4, 96);
 }
 
 
@@ -11,13 +11,16 @@ body {
     padding: 50px;
     width:600px;
     margin: 10px auto;
+    font-weight: 900;
 }
+
 .weather-card {
-	background-color: blue !important;
-	border: 2px solid #adb1f0 !important;
+	background-color: rgb(98, 98, 247) !important;
+	border: 2px solid #adb2f5 !important;
     padding: 50px;
     width:600px;
     margin: 10px auto;
+    border-radius:25px ;
 }
 .my-custom-btn {
     background-color: #f4ebeb; /* custom color */
@@ -26,7 +29,14 @@ body {
     padding: 10px 25px;
     font-weight: bold;
     transition: all 0.3s ease;
-    color: #5e5b5b;
+    color: #969494;
+}
+.my-custom-btn:hover {
+    background-color: rgb(244, 247, 248); /* darker shade on hover */
+    color: #565353;
+    border:2px solid #b89af2;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
 }
 
 
